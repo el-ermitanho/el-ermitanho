@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="IX · El Ermitaño — davidsant7e" width="100%">
+  <img src="assets/banner.svg" alt="IX · El Ermitaño — el-ermitanho" width="100%">
 </p>
 
 Soy desarrollador **backend** y estoy aprendiendo **Android**. Cada proyecto que empiezo tiene su carta de los Arcanos Mayores: la carta principal es la plataforma original y las versiones para otras plataformas son ramas de la misma carta.
@@ -9,59 +9,59 @@ Soy desarrollador **backend** y estoy aprendiendo **Android**. Cada proyecto que
 <table>
   <tr>
     <td align="center" valign="top" width="20%">
-      <a href="https://github.com/davidsant7e/mazo-android"><img src="assets/cartas/00-el-loco.svg" alt="0 · El Loco" width="140"></a><br>
-      <b><a href="https://github.com/davidsant7e/mazo-android">El Mazo</a></b><br>
+      <a href="https://github.com/el-ermitanho/mazo-android"><img src="assets/cartas/00-el-loco.svg" alt="0 · El Loco" width="140"></a><br>
+      <b><a href="https://github.com/el-ermitanho/mazo-android">El Mazo</a></b><br>
       <sub>Todas las cartas en un solo lugar: abre cada app, revisa sus permisos y si hay versión nueva.</sub><br>
       <sub><code>Android</code> · <code>Kotlin</code> · <code>Compose</code></sub>
     </td>
     <td align="center" valign="top" width="20%">
-      <a href="https://github.com/davidsant7e/el-mago"><img src="assets/cartas/01-el-mago.svg" alt="I · El Mago" width="140"></a><br>
-      <b><a href="https://github.com/davidsant7e/el-mago">El Mago</a></b><br>
+      <a href="https://github.com/el-ermitanho/el-mago"><img src="assets/cartas/01-el-mago.svg" alt="I · El Mago" width="140"></a><br>
+      <b><a href="https://github.com/el-ermitanho/el-mago">El Mago</a></b><br>
       <sub>Escribe en el PC desde el celular: burbuja flotante, por el Wi-Fi de la casa.</sub><br>
       <sub><code>Windows</code> · <code>Android</code> · <code>Kotlin</code> · <code>C#</code></sub>
     </td>
     <td align="center" valign="top" width="20%">
-      <a href="https://github.com/davidsant7e/sacerdotisa"><img src="assets/cartas/02-la-sacerdotisa.svg" alt="II · La Sacerdotisa" width="140"></a><br>
-      <b><a href="https://github.com/davidsant7e/sacerdotisa">La Sacerdotisa</a></b><br>
+      <a href="https://github.com/el-ermitanho/sacerdotisa"><img src="assets/cartas/02-la-sacerdotisa.svg" alt="II · La Sacerdotisa" width="140"></a><br>
+      <b><a href="https://github.com/el-ermitanho/sacerdotisa">La Sacerdotisa</a></b><br>
       <sub>Corrector que explica el porqué de cada error: mayúsculas, tildes, palabras que se confunden.</sub><br>
       <sub><code>Extensión</code> · <code>Windows</code> · <code>Android</code> · <code>LanguageTool</code></sub>
     </td>
     <td align="center" valign="top" width="20%">
-      <a href="https://github.com/davidsant7e/emperatriz-android"><img src="assets/cartas/03-la-emperatriz.svg" alt="III · La Emperatriz" width="140"></a><br>
-      <b><a href="https://github.com/davidsant7e/emperatriz-android">La Emperatriz</a></b><br>
+      <a href="https://github.com/el-ermitanho/emperatriz-android"><img src="assets/cartas/03-la-emperatriz.svg" alt="III · La Emperatriz" width="140"></a><br>
+      <b><a href="https://github.com/el-ermitanho/emperatriz-android">La Emperatriz</a></b><br>
       <sub>Lista de compras por proyectos; dictas lo que necesitas y Gemini busca los precios.</sub><br>
       <sub><code>Android</code> · <code>Kotlin</code> · <code>Gemini</code></sub>
     </td>
     <td align="center" valign="top" width="20%">
-      <a href="https://github.com/davidsant7e/emperador-android"><img src="assets/cartas/04-el-emperador.svg" alt="IV · El Emperador" width="140"></a><br>
-      <b><a href="https://github.com/davidsant7e/emperador-android">El Emperador</a></b><br>
+      <a href="https://github.com/el-ermitanho/emperador-android"><img src="assets/cartas/04-el-emperador.svg" alt="IV · El Emperador" width="140"></a><br>
+      <b><a href="https://github.com/el-ermitanho/emperador-android">El Emperador</a></b><br>
       <sub>Inventario de la casa por espacios, orientación y soleamiento.</sub><br>
       <sub><code>Android</code> · <code>Kotlin</code> · <code>Compose</code></sub>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="20%">
-      <a href="https://github.com/davidsant7e/codelock-android"><img src="assets/cartas/05-el-hierofante.svg" alt="V · El Hierofante" width="140"></a><br>
-      <b><a href="https://github.com/davidsant7e/codelock-android">CodeLock</a></b><br>
+      <a href="https://github.com/el-ermitanho/codelock-android"><img src="assets/cartas/05-el-hierofante.svg" alt="V · El Hierofante" width="140"></a><br>
+      <b><a href="https://github.com/el-ermitanho/codelock-android">CodeLock</a></b><br>
       <sub>Una pregunta de programación cada vez que desbloqueas el celular.</sub><br>
       <sub><code>Android</code> · <code>Kotlin</code> · <code>Compose</code></sub><br>
-      <sub>Rama Windows: <a href="https://github.com/davidsant7e/codelock-windows">codelock-windows</a></sub>
+      <sub>Rama Windows: <a href="https://github.com/el-ermitanho/codelock-windows">codelock-windows</a></sub>
     </td>
     <td align="center" valign="top" width="20%">
-      <a href="https://github.com/davidsant7e/el-carro-android"><img src="assets/cartas/07-el-carro.svg" alt="VII · El Carro" width="140"></a><br>
-      <b><a href="https://github.com/davidsant7e/el-carro-android">El Carro</a></b><br>
+      <a href="https://github.com/el-ermitanho/el-carro-android"><img src="assets/cartas/07-el-carro.svg" alt="VII · El Carro" width="140"></a><br>
+      <b><a href="https://github.com/el-ermitanho/el-carro-android">El Carro</a></b><br>
       <sub>Rutas alternativas en carro y moto, con varias paradas.</sub><br>
       <sub><code>Android</code> · <code>Kotlin</code> · <code>Mapas</code></sub>
     </td>
     <td align="center" valign="top" width="20%">
-      <a href="https://github.com/davidsant7e/girar-pantalla"><img src="assets/cartas/10-la-rueda.svg" alt="X · La Rueda de la Fortuna" width="140"></a><br>
-      <b><a href="https://github.com/davidsant7e/girar-pantalla">GirarPantalla</a></b><br>
+      <a href="https://github.com/el-ermitanho/girar-pantalla"><img src="assets/cartas/10-la-rueda.svg" alt="X · La Rueda de la Fortuna" width="140"></a><br>
+      <b><a href="https://github.com/el-ermitanho/girar-pantalla">GirarPantalla</a></b><br>
       <sub>Gira la pantalla de Windows con un atajo de teclado.</sub><br>
       <sub><code>Windows</code> · <code>PowerShell</code> · <code>C#</code></sub>
     </td>
     <td align="center" valign="top" width="20%">
-      <a href="https://github.com/davidsant7e/justicia"><img src="assets/cartas/11-la-justicia.svg" alt="XI · La Justicia" width="140"></a><br>
-      <b><a href="https://github.com/davidsant7e/justicia">La Justicia</a></b><br>
+      <a href="https://github.com/el-ermitanho/justicia"><img src="assets/cartas/11-la-justicia.svg" alt="XI · La Justicia" width="140"></a><br>
+      <b><a href="https://github.com/el-ermitanho/justicia">La Justicia</a></b><br>
       <sub>Revisa lo que vas a commitear (claves, archivos sensibles, depuración) y sugiere el mensaje.</sub><br>
       <sub><code>VS Code</code> · <code>Kiro</code> · <code>Visual Studio</code> · <code>Gemini</code></sub>
     </td>
@@ -75,14 +75,14 @@ Soy desarrollador **backend** y estoy aprendiendo **Android**. Cada proyecto que
   </tr>
   <tr>
     <td align="center" valign="top" width="20%">
-      <a href="https://github.com/davidsant7e/el-sol"><img src="assets/cartas/19-el-sol.svg" alt="XIX · El Sol" width="140"></a><br>
-      <b><a href="https://github.com/davidsant7e/el-sol">El Sol</a></b><br>
+      <a href="https://github.com/el-ermitanho/el-sol"><img src="assets/cartas/19-el-sol.svg" alt="XIX · El Sol" width="140"></a><br>
+      <b><a href="https://github.com/el-ermitanho/el-sol">El Sol</a></b><br>
       <sub>Arma los escenarios de prueba, los automatiza (Playwright y Maestro) y entrega el informe en PDF.</sub><br>
       <sub><code>VS Code</code> · <code>Kiro</code> · <code>Playwright</code> · <code>Maestro</code></sub>
     </td>
     <td align="center" valign="top" width="20%">
-      <a href="https://github.com/davidsant7e/miccheck-android"><img src="assets/cartas/20-el-juicio.svg" alt="XX · El Juicio" width="140"></a><br>
-      <b><a href="https://github.com/davidsant7e/miccheck-android">MicCheck</a></b><br>
+      <a href="https://github.com/el-ermitanho/miccheck-android"><img src="assets/cartas/20-el-juicio.svg" alt="XX · El Juicio" width="140"></a><br>
+      <b><a href="https://github.com/el-ermitanho/miccheck-android">MicCheck</a></b><br>
       <sub>Diagnostica el micrófono del celular y sugiere qué hacer si falla.</sub><br>
       <sub><code>Android</code> · <code>Kotlin</code> · <code>AudioRecord</code></sub>
     </td>

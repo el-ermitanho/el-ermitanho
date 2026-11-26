@@ -29,9 +29,25 @@
 <path d="M322 284 l3 7 l7 1 l-5 5 l1 7 l-6 -3 l-6 3 l1 -7 l-5 -5 l7 -1 Z" fill="#1f2a5c"/>
 </g>
 </g>
+<!-- búho volando frente a la luna -->
+<circle cx="1105" cy="92" r="58" fill="#f4a582" fill-opacity=".22"/>
+<circle cx="1105" cy="92" r="40" fill="#f4a582" fill-opacity=".28"/>
+<g transform="translate(1100 100) rotate(-8) scale(1.05)"><g class="buho">
+  <path d="M-12 -8 C-28 -28 -52 -36 -74 -30 L-97 -26 Q-102 -22 -97 -18 L-82 -17 L-99 -11 Q-103 -6 -97 -4 L-82 -7 L-95 1 Q-98 6 -92 7 L-77 1 L-87 11 Q-89 16 -83 15 L-67 7 C-52 18 -30 21 -12 18 Z" fill="#1f2a5c"/><path d="M-20 -12 q5 4 10 0 M-34 -16 q5 4 10 0 M-48 -20 q5 4 10 0 M-62 -22 q5 4 10 0 M-28 -2 q5 4 10 0 M-42 -6 q5 4 10 0 M-56 -9 q5 4 10 0 M-36 8 q5 4 10 0 M-50 4 q5 4 10 0" stroke="#f4a582" stroke-opacity=".45" stroke-width="1.6" fill="none" stroke-linecap="round"/><g transform="scale(-1 1)"><path d="M-12 -8 C-28 -28 -52 -36 -74 -30 L-97 -26 Q-102 -22 -97 -18 L-82 -17 L-99 -11 Q-103 -6 -97 -4 L-82 -7 L-95 1 Q-98 6 -92 7 L-77 1 L-87 11 Q-89 16 -83 15 L-67 7 C-52 18 -30 21 -12 18 Z" fill="#1f2a5c"/><path d="M-20 -12 q5 4 10 0 M-34 -16 q5 4 10 0 M-48 -20 q5 4 10 0 M-62 -22 q5 4 10 0 M-28 -2 q5 4 10 0 M-42 -6 q5 4 10 0 M-56 -9 q5 4 10 0 M-36 8 q5 4 10 0 M-50 4 q5 4 10 0" stroke="#f4a582" stroke-opacity=".45" stroke-width="1.6" fill="none" stroke-linecap="round"/></g>
+  <path d="M-10 30 Q0 48 10 30 Z" fill="#1f2a5c"/>
+  <ellipse cx="0" cy="8" rx="19" ry="27" fill="#1f2a5c"/>
+  <path d="M-8 6 q2 3 4 0 M4 6 q2 3 4 0 M-4 14 q2 3 4 0 M-10 21 q2 3 4 0 M6 21 q2 3 4 0 M-2 27 q2 3 4 0" stroke="#f4a582" stroke-opacity=".55" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  <path d="M-6 33 l-2 7 M-2 34 l0 7 M2 34 l0 7 M6 33 l2 7" stroke="#f4a582" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M-15 -28 L-20 -45 L-5 -33 Z M15 -28 L20 -45 L5 -33 Z" fill="#1f2a5c"/>
+  <circle cx="0" cy="-18" r="18" fill="#1f2a5c"/>
+  <path d="M0 -30 C-6 -34 -17 -32 -17 -20 C-17 -10 -8 -6 0 -4 C8 -6 17 -10 17 -20 C17 -32 6 -34 0 -30 Z" fill="#33407e"/>
+  <circle cx="-7.5" cy="-19" r="6.5" fill="#f4a582"/><circle cx="7.5" cy="-19" r="6.5" fill="#f4a582"/>
+  <circle cx="-7" cy="-19" r="3" fill="#1f2a5c"/><circle cx="7" cy="-19" r="3" fill="#1f2a5c"/>
+  <path d="M-2.5 -13 L2.5 -13 L0 -7 Z" fill="#f4a582"/>
+</g></g>
 <path d="M0 360 V330 L300 300 L520 336 L760 310 L1200 340 V360 Z" fill="#1f2a5c"/>
 <text x="500" y="128" fill="#f4a582" font-family="'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="bold" letter-spacing="8">IX · EL ERMITAÑO</text>
-<text x="500" y="196" fill="#ffffff" font-family="'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="bold">davidsant7e</text>
+<text x="500" y="196" fill="#ffffff" font-family="'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="bold">el-ermitanho</text>
 <text x="500" y="244" fill="#fbe4d6" font-family="'Helvetica Neue', Arial, sans-serif" font-size="24">Backend que aprende Android, un arcano a la vez.</text>
 </g>
 </svg>
