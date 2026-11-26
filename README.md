@@ -48,6 +48,12 @@ Soy desarrollador **backend** y estoy aprendiendo **Android**. Cada proyecto que
       <sub>Rama Windows: <a href="https://github.com/el-ermitanho/codelock-windows">codelock-windows</a></sub>
     </td>
     <td align="center" valign="top" width="20%">
+      <a href="https://github.com/el-ermitanho/los-enamorados-android"><img src="assets/cartas/06-los-enamorados.svg" alt="VI · Los Enamorados" width="140"></a><br>
+      <b><a href="https://github.com/el-ermitanho/los-enamorados-android">Los Enamorados</a></b><br>
+      <sub>Habla directo con el smartwatch: pasos, pulso, presión, clima y avisos, sin la app del fabricante.</sub><br>
+      <sub><code>Android</code> · <code>Kotlin</code> · <code>Bluetooth LE</code></sub>
+    </td>
+    <td align="center" valign="top" width="20%">
       <a href="https://github.com/el-ermitanho/el-carro-android"><img src="assets/cartas/07-el-carro.svg" alt="VII · El Carro" width="140"></a><br>
       <b><a href="https://github.com/el-ermitanho/el-carro-android">El Carro</a></b><br>
       <sub>Rutas alternativas en carro y moto, con varias paradas.</sub><br>
@@ -65,6 +71,8 @@ Soy desarrollador **backend** y estoy aprendiendo **Android**. Cada proyecto que
       <sub>Revisa lo que vas a commitear (claves, archivos sensibles, depuración) y sugiere el mensaje.</sub><br>
       <sub><code>VS Code</code> · <code>Kiro</code> · <code>Visual Studio</code> · <code>Gemini</code></sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="20%">
       <img src="assets/cartas/17-la-estrella.svg" alt="XVII · La Estrella" width="140"><br>
       <b>AudioNovel</b><br>
@@ -72,8 +80,12 @@ Soy desarrollador **backend** y estoy aprendiendo **Android**. Cada proyecto que
       <sub><code>Python</code> · <code>FastAPI</code> · <code>Android</code></sub><br>
       <sub><i>Repositorio privado</i></sub>
     </td>
-  </tr>
-  <tr>
+    <td align="center" valign="top" width="20%">
+      <a href="https://github.com/el-ermitanho/la-luna-android"><img src="assets/cartas/18-la-luna.svg" alt="XVIII · La Luna" width="140"></a><br>
+      <b><a href="https://github.com/el-ermitanho/la-luna-android">La Luna</a></b><br>
+      <sub>Checks del día y tipos de día que se repiten (viaje, trabajo…); avisa si algo se cruza.</sub><br>
+      <sub><code>Android</code> · <code>Kotlin</code> · <code>Compose</code></sub>
+    </td>
     <td align="center" valign="top" width="20%">
       <a href="https://github.com/el-ermitanho/el-sol"><img src="assets/cartas/19-el-sol.svg" alt="XIX · El Sol" width="140"></a><br>
       <b><a href="https://github.com/el-ermitanho/el-sol">El Sol</a></b><br>
@@ -97,6 +109,15 @@ Soy desarrollador **backend** y estoy aprendiendo **Android**. Cada proyecto que
   </tr>
 </table>
 
+## 🎨 Arcanos Theme
+
+<p>
+  <a href="https://github.com/el-ermitanho/arcanos-theme"><img src="assets/arcanos-theme.svg" alt="Arcanos Theme" width="72" align="left"></a>
+  <b><a href="https://github.com/el-ermitanho/arcanos-theme">Arcanos Theme</a></b>: el mazo hecho tema de color para el editor. Seis cartas (Arcanos, La Luna, La Estrella, El Ermitaño, El Sol y La Emperatriz), con el contraste revisado.<br>
+  <sub><code>VS Code</code> · <code>Kiro</code> · <a href="https://marketplace.visualstudio.com/items?itemName=el-ermitanho.arcanos-theme">VS Code Marketplace</a> · <a href="https://open-vsx.org/extension/el-ermitanho/arcanos-theme">Open VSX</a></sub>
+</p>
+<br clear="left">
+
 ## 🛠️ Con qué trabajo
 
 `C#` · `.NET` · `Java` · `Spring Boot` · `Kotlin` · `Jetpack Compose` · `Android` · `Python` · `FastAPI` · `SQLite` · `PowerShell` · `Docker` · `Git`
@@ -104,6 +125,6 @@ Soy desarrollador **backend** y estoy aprendiendo **Android**. Cada proyecto que
 ## 🔭 Ahora mismo
 
 - Aprendiendo Android con proyectos reales, del primer `Hello Android` al celular.
-- Cartas libres, esperando su proyecto: VI, VIII, XII, XIII, XV, XVI y XVIII.
+- Cartas libres, esperando su proyecto: VIII, XII, XIII, XV y XVI.
 
 <p align="center"><sub>Ilustraciones propias en estilo duotono · azul noche <code>#1f2a5c</code> y durazno <code>#f4a582</code></sub></p>
