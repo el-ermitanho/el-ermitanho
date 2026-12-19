@@ -20,7 +20,7 @@ Soy desarrollador **backend** y estoy aprendiendo **Android**. Cada proyecto que
       <a href="https://github.com/el-ermitanho/el-mago"><img src="assets/cartas/01-el-mago.svg" alt="I · El Mago" width="140"></a><br>
       <b><a href="https://github.com/el-ermitanho/el-mago">El Mago</a></b><br>
       <sub>Escribe en el PC desde el celular: burbuja flotante, por el Wi-Fi de la casa.</sub><br>
-      <sub><code>Windows</code> · <code>Android</code> · <code>Kotlin</code> · <code>C#</code></sub>
+      <sub><code>Windows</code> · <code>Android</code> · <code>C#</code> · <code>Kotlin</code></sub>
     </td>
     <td align="center" valign="top" width="20%">
       <a href="https://github.com/el-ermitanho/sacerdotisa"><img src="assets/cartas/02-la-sacerdotisa.svg" alt="II · La Sacerdotisa" width="140"></a><br>
@@ -45,8 +45,8 @@ Soy desarrollador **backend** y estoy aprendiendo **Android**. Cada proyecto que
     <td align="center" valign="top" width="20%">
       <a href="https://github.com/el-ermitanho/codelock-android"><img src="assets/cartas/05-el-hierofante.svg" alt="V · El Hierofante" width="140"></a><br>
       <b><a href="https://github.com/el-ermitanho/codelock-android">CodeLock</a></b><br>
-      <sub>Una pregunta de programación cada vez que desbloqueas el celular.</sub><br>
-      <sub><code>Android</code> · <code>Kotlin</code> · <code>Compose</code></sub><br>
+      <sub>Una pregunta de programación cada vez que desbloqueas el celular (y el PC).</sub><br>
+      <sub><code>Android</code> · <code>Kotlin</code> · <code>Windows</code></sub><br>
       <sub>Rama Windows: <a href="https://github.com/el-ermitanho/codelock-windows">codelock-windows</a></sub>
     </td>
     <td align="center" valign="top" width="20%">
