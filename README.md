@@ -62,19 +62,25 @@ Soy desarrollador **backend** y estoy aprendiendo **Android**. Cada proyecto que
       <sub><code>Android</code> · <code>Kotlin</code> · <code>Mapas</code></sub>
     </td>
     <td align="center" valign="top" width="20%">
+      <a href="https://github.com/el-ermitanho/la-fuerza-android"><img src="assets/cartas/08-la-fuerza.svg" alt="VIII · La Fuerza" width="140"></a><br>
+      <b><a href="https://github.com/el-ermitanho/la-fuerza-android">La Fuerza</a></b><br>
+      <sub>Tu PC en vivo en el celular: CPU, RAM y red con la tendencia del último minuto, en un widget o a pantalla completa.</sub><br>
+      <sub><code>Android</code> · <code>Kotlin</code> · <code>Windows</code> · <code>Glances</code></sub>
+    </td>
+    <td align="center" valign="top" width="20%">
       <a href="https://github.com/el-ermitanho/girar-pantalla"><img src="assets/cartas/10-la-rueda.svg" alt="X · La Rueda de la Fortuna" width="140"></a><br>
       <b><a href="https://github.com/el-ermitanho/girar-pantalla">GirarPantalla</a></b><br>
       <sub>Gira la pantalla de Windows con un atajo de teclado.</sub><br>
       <sub><code>Windows</code> · <code>PowerShell</code> · <code>C#</code></sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="20%">
       <a href="https://github.com/el-ermitanho/justicia"><img src="assets/cartas/11-la-justicia.svg" alt="XI · La Justicia" width="140"></a><br>
       <b><a href="https://github.com/el-ermitanho/justicia">La Justicia</a></b><br>
       <sub>Revisa lo que vas a commitear (claves, archivos sensibles, depuración) y sugiere el mensaje.</sub><br>
       <sub><code>VS Code</code> · <code>Kiro</code> · <code>Visual Studio</code> · <code>Gemini</code></sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="20%">
       <img src="assets/cartas/17-la-estrella.svg" alt="XVII · La Estrella" width="140"><br>
       <b>AudioNovel</b><br>
@@ -100,6 +106,8 @@ Soy desarrollador **backend** y estoy aprendiendo **Android**. Cada proyecto que
       <sub>Diagnostica el micrófono del celular y sugiere qué hacer si falla.</sub><br>
       <sub><code>Android</code> · <code>Kotlin</code> · <code>AudioRecord</code></sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="20%">
       <img src="assets/cartas/21-el-mundo.svg" alt="XXI · El Mundo" width="140"><br>
       <b>El Mundo</b><br>
@@ -127,6 +135,6 @@ Soy desarrollador **backend** y estoy aprendiendo **Android**. Cada proyecto que
 ## 🔭 Ahora mismo
 
 - Aprendiendo Android con proyectos reales, del primer `Hello Android` al celular.
-- Cartas libres, esperando su proyecto: VIII, XII, XIII, XV y XVI.
+- Cartas libres, esperando su proyecto: XII, XIII, XV y XVI.
 
 <p align="center"><sub>Ilustraciones propias en estilo duotono · azul noche <code>#1f2a5c</code> y durazno <code>#f4a582</code></sub></p>
