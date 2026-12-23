@@ -82,6 +82,12 @@ Soy desarrollador **backend** y estoy aprendiendo **Android**. Cada proyecto que
       <sub><code>VS Code</code> · <code>Kiro</code> · <code>Visual Studio</code> · <code>Gemini</code></sub>
     </td>
     <td align="center" valign="top" width="20%">
+      <a href="https://github.com/el-ermitanho/el-colgado-android"><img src="assets/cartas/12-el-colgado.svg" alt="XII · El Colgado" width="140"></a><br>
+      <b><a href="https://github.com/el-ermitanho/el-colgado-android">El Colgado</a></b><br>
+      <sub>Guarda con la voz una duda para revisar después, o la dirección donde estás, sin mirar la pantalla.</sub><br>
+      <sub><code>Android</code> · <code>Kotlin</code> · <code>Voz</code> · <code>Mapas</code></sub>
+    </td>
+    <td align="center" valign="top" width="20%">
       <img src="assets/cartas/17-la-estrella.svg" alt="XVII · La Estrella" width="140"><br>
       <b>AudioNovel</b><br>
       <sub>Traduce novelas ligeras y las convierte en audio para escucharlas en el celular.</sub><br>
@@ -100,14 +106,14 @@ Soy desarrollador **backend** y estoy aprendiendo **Android**. Cada proyecto que
       <sub>Arma los escenarios de prueba, los automatiza (Playwright y Maestro) y entrega el informe en PDF.</sub><br>
       <sub><code>VS Code</code> · <code>Kiro</code> · <code>Playwright</code> · <code>Maestro</code></sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="20%">
       <a href="https://github.com/el-ermitanho/miccheck-android"><img src="assets/cartas/20-el-juicio.svg" alt="XX · El Juicio" width="140"></a><br>
       <b><a href="https://github.com/el-ermitanho/miccheck-android">MicCheck</a></b><br>
       <sub>Diagnostica el micrófono del celular y sugiere qué hacer si falla.</sub><br>
       <sub><code>Android</code> · <code>Kotlin</code> · <code>AudioRecord</code></sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="20%">
       <img src="assets/cartas/21-el-mundo.svg" alt="XXI · El Mundo" width="140"><br>
       <b>El Mundo</b><br>
@@ -128,6 +134,15 @@ Soy desarrollador **backend** y estoy aprendiendo **Android**. Cada proyecto que
 </p>
 <br clear="left">
 
+## 📚 Estudios
+
+<p>
+  <a href="https://github.com/el-ermitanho/docker-learning"><img src="assets/estudios.svg" alt="Estudios" width="72" align="left"></a>
+  <b><a href="https://github.com/el-ermitanho/docker-learning">Docker Learning</a></b>: Docker desde cero, fase por fase, con una aplicación de notas como hilo conductor: Compose, seguridad, CI/CD, respaldos y Kubernetes.<br>
+  <sub><code>Docker</code> · <code>Compose</code> · <code>Swarm</code> · <code>Kubernetes</code> · <code>GitHub Actions</code></sub>
+</p>
+<br clear="left">
+
 ## 🛠️ Con qué trabajo
 
 `C#` · `.NET` · `Java` · `Spring Boot` · `Kotlin` · `Jetpack Compose` · `Android` · `Python` · `FastAPI` · `SQLite` · `PowerShell` · `Docker` · `Git`
@@ -135,6 +150,6 @@ Soy desarrollador **backend** y estoy aprendiendo **Android**. Cada proyecto que
 ## 🔭 Ahora mismo
 
 - Aprendiendo Android con proyectos reales, del primer `Hello Android` al celular.
-- Cartas libres, esperando su proyecto: XII, XIII, XV y XVI.
+- Cartas libres, esperando su proyecto: XIII, XV y XVI.
 
 <p align="center"><sub>Ilustraciones propias en estilo duotono · azul noche <code>#1f2a5c</code> y durazno <code>#f4a582</code></sub></p>
